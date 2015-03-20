@@ -1,0 +1,1 @@
+Esporadicamente, colocarei desafios para serem resolvidos na disciplina valendo pontos extras em avaliações parciais ou oficiais. A descrição destes desafios, bem como o anúncio de um vencedor (se houver) serão feitos a partir da opção Issues, disponível na página principal do repositório.
