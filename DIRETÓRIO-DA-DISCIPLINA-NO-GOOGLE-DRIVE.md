@@ -1,1 +1,1 @@
-[Diretório da disciplina no google drive](http://goo.gl/CBKWnU)
+[Diretório da disciplina no google drive](https://drive.google.com/folderview?id=0B2V7bqx0K1HkfkpOZVFVck1RNUlWQi1kMGM0SGdzMTJrSms3eF85bHQ3cVZiWmFFWmFyc2c&usp=sharing)
